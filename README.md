@@ -1,5 +1,8 @@
 # GlobalProtect OpenConnect — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [GlobalProtect OpenConnect setup guide](https://aqmakkwa.github.io/globalprotect-openconnect-guide/)
+
 ---
 
 <table>
