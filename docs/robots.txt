@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aqmakkwa.github.io/globalprotect-openconnect-guide/sitemap.xml
